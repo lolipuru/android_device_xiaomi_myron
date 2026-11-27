@@ -18,6 +18,12 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD += \
 	tfa98xx_dlkm.ko \
 	focaltech_touch_3683.ko
 
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD += \
+    focaltech_touch_3683.ko
+
+BOOT_KERNEL_MODULES += \
+    focaltech_touch_3683.ko
+
 TARGET_ODM_PROP += $(DEVICE_PATH)/configs/properties/odm.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop
 
