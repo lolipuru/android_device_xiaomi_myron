@@ -56,6 +56,7 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib64/libMiEmojiEffect.so',
         'odm/lib64/libMiPhotoFilter.so',
         'odm/lib64/libMiVideoFilter.so',
+        'odm/lib64/libpendant_wrapper.so',
         'odm/lib64/libwa_widelens_undistort.so',
     ): blob_fixup()
         .clear_symbol_version('AHardwareBuffer_allocate')
