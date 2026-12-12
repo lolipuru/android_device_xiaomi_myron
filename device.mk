@@ -35,7 +35,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.security.keymint3-service.strongbox.nxp \
-    android.hardware.weaver-service.nxp
+    android.hardware.weaver2-service.nxp
 
 # Properties
 PRODUCT_COPY_FILES += \
