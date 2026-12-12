@@ -145,6 +145,8 @@ blob_fixups: blob_fixups_user_type = {
             ),
             b'\x5f\x24\x03\xd5\x00\x00\x80\x52\xc0\x03\x5f\xd6\\1',
         ),
+    'odm/lib64/libmialgoengine_custom.so': blob_fixup()
+        .sig_replace('20 01 48 7A 21 02 02 54 00 E4 00 6F', '20 01 48 7A 1F 20 03 D5 00 E4 00 6F'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
