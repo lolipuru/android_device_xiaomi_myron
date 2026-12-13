@@ -186,9 +186,6 @@ vendor/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml
 odm/firmware_oemvm/oemvm/boot/oemvm.elf
 odm/firmware_oemvm/oemvm/oemvm.dtbo
 
-# fastbootd firmware data
-odm/firmware/fastboot.bin
-
 # Camera
 odm/bin/hw/misensor_camera
 odm/bin/hw/vendor.qti.camera.provider-service_64
