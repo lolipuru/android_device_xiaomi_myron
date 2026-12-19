@@ -1473,8 +1473,6 @@ odm/etc/display/mdss_dsi_p11u_42_0d_0a_dsc_cmd_bl.json
 odm/etc/display/qdcm_calib_data_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.json
 
 # Dolby
-odm/etc/dolby/dax-default-spatializer.xml
-odm/etc/dolby/dax-default.xml
 odm/etc/surfaceflinger/dolby_vision.cfg
 odm/vendor/etc/dolby_vision.cfg
 odm/vendor/persist/display/dolby_vision.cfg
