@@ -1,0 +1,2 @@
+# SensorsTorchMonitor
+user=system seinfo=platform isPrivApp=true name=org.lineageos.sensors.torchmonitor domain=sensors_torch_monitor_app type=system_app_data_file levelFrom=all

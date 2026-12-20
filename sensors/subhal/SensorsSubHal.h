@@ -101,6 +101,7 @@ class SensorsSubHal : public ISensorsSubHal, public IHalProxyCallback {
     const prop_info* torch_pi_ = nullptr;
     uint32_t torch_serial_ = 0;
     bool torch_on_ = false;
+    bool torch_initialized_ = false;
     int64_t torch_off_ns_ = INT64_MIN / 2;
 };
 

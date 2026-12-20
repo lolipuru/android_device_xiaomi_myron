@@ -1,0 +1,16 @@
+type sensors_torch_monitor_app, domain, coredomain;
+typeattribute sensors_torch_monitor_app mlstrustedsubject;
+
+app_domain(sensors_torch_monitor_app)
+
+allow sensors_torch_monitor_app activity_service:service_manager find;
+allow sensors_torch_monitor_app activity_task_service:service_manager find;
+allow sensors_torch_monitor_app cameraserver_service:service_manager find;
+allow sensors_torch_monitor_app device_state_service:service_manager find;
+binder_call(sensors_torch_monitor_app, cameraserver)
+
+set_prop(sensors_torch_monitor_app, sensors_torch_prop)
+
+allow sensors_torch_monitor_app system_app_data_file:dir create_dir_perms;
+allow sensors_torch_monitor_app system_app_data_file:file create_file_perms;
+allow sensors_torch_monitor_app system_app_data_file:lnk_file create_file_perms;

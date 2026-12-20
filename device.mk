@@ -44,7 +44,8 @@ PRODUCT_COPY_FILES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    sensors.qsh_wrapper
+    sensors.qsh_wrapper \
+    SensorsTorchMonitor
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
