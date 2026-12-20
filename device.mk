@@ -58,5 +58,7 @@ PRODUCT_PACKAGES += \
     NfcOverlayMyron \
     SettingsOverlayMyron \
     SettingsProviderOverlayMyron \
+    SettingsProviderOverlayMyronCN \
     SystemUIResMyron \
-    WifiOverlayMyron
+    WifiOverlayMyron \
+    WifiOverlayMyronCN

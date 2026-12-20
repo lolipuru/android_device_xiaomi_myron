@@ -7,3 +7,10 @@ runtime_resource_overlay {
     name: "SettingsProviderOverlayMyron",
     vendor: true,
 }
+
+runtime_resource_overlay {
+    name: "SettingsProviderOverlayMyronCN",
+    manifest: "AndroidManifest-CN.xml",
+    resource_dirs: ["res-CN"],
+    vendor: true,
+}

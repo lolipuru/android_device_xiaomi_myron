@@ -7,3 +7,10 @@ runtime_resource_overlay {
     name: "WifiOverlayMyron",
     vendor: true,
 }
+
+runtime_resource_overlay {
+    name: "WifiOverlayMyronCN",
+    manifest: "AndroidManifest-CN.xml",
+    resource_dirs: ["res-CN"],
+    vendor: true,
+}
